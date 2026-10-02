@@ -1,0 +1,4 @@
+- [ ] Build the Kubernetes operations console at `/`.
+- [ ] Add safe connection, diagnosis, repair-preview, and manual-runbook interactions.
+- [ ] Verify the preview visually and confirm the build is clean.
+- [ ] Leave real SSH execution open until a server-side SSH bridge and credential policy are supplied.
