@@ -8,3 +8,8 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+
+## Kubernetes operations safety
+
+- Keep SSH execution and root credentials on a server-side connection bridge; browser interactions may only preview diagnostics and require explicit approval for repairs.
