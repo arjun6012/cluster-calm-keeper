@@ -1,4 +1,6 @@
 - [x] Build the Kubernetes operations console at `/`.
 - [x] Add safe connection, diagnosis, repair-preview, and manual-runbook interactions.
 - [x] Verify the preview visually and confirm the build is clean.
-- [ ] Leave real SSH execution open until a server-side SSH bridge and credential policy are supplied.
+- [x] Remove all invented cluster, incident, diagnostic, activity, and repair results from the console.
+- [ ] Wire read-only checks to the user-provided server-side SSH bridge after its endpoint and request format are supplied.
+- [ ] Keep repair execution disabled until live diagnostics and an explicit approval flow are available.
